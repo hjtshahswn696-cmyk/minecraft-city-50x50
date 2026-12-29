@@ -834,34 +834,6 @@ fill ~116 ~2 ~36 ~119 ~5 ~36 glass
 fill ~107 ~2 ~51 ~110 ~5 ~51 glass
 fill ~116 ~2 ~51 ~119 ~5 ~51 glass
 fill ~106 ~7 ~36 ~121 ~7 ~51 smooth_quartz
-fill ~75 ~0 ~145 ~92 ~0 ~162 smooth_quartz
-fill ~76 ~1 ~146 ~91 ~7 ~161 white_concrete hollow
-fill ~77 ~2 ~146 ~80 ~5 ~146 glass
-fill ~86 ~2 ~146 ~89 ~5 ~146 glass
-fill ~77 ~2 ~161 ~80 ~5 ~161 glass
-fill ~86 ~2 ~161 ~89 ~5 ~161 glass
-fill ~76 ~7 ~146 ~91 ~7 ~161 smooth_quartz
-fill ~105 ~0 ~145 ~122 ~0 ~162 smooth_quartz
-fill ~106 ~1 ~146 ~121 ~7 ~161 white_concrete hollow
-fill ~107 ~2 ~146 ~110 ~5 ~146 glass
-fill ~116 ~2 ~146 ~119 ~5 ~146 glass
-fill ~107 ~2 ~161 ~110 ~5 ~161 glass
-fill ~116 ~2 ~161 ~119 ~5 ~161 glass
-fill ~106 ~7 ~146 ~121 ~7 ~161 smooth_quartz
-fill ~75 ~0 ~175 ~92 ~0 ~192 smooth_quartz
-fill ~76 ~1 ~176 ~91 ~7 ~191 white_concrete hollow
-fill ~77 ~2 ~176 ~80 ~5 ~176 glass
-fill ~86 ~2 ~176 ~89 ~5 ~176 glass
-fill ~77 ~2 ~191 ~80 ~5 ~191 glass
-fill ~86 ~2 ~191 ~89 ~5 ~191 glass
-fill ~76 ~7 ~176 ~91 ~7 ~191 smooth_quartz
-fill ~105 ~0 ~175 ~122 ~0 ~192 smooth_quartz
-fill ~106 ~1 ~176 ~121 ~7 ~191 white_concrete hollow
-fill ~107 ~2 ~176 ~110 ~5 ~176 glass
-fill ~116 ~2 ~176 ~119 ~5 ~176 glass
-fill ~107 ~2 ~191 ~110 ~5 ~191 glass
-fill ~116 ~2 ~191 ~119 ~5 ~191 glass
-fill ~106 ~7 ~176 ~121 ~7 ~191 smooth_quartz
 setblock ~151 ~1 ~151 oak_log
 fill ~149 ~2 ~149 ~153 ~5 ~153 oak_leaves
 setblock ~151 ~1 ~159 oak_log
